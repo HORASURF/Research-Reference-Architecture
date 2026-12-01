@@ -21,10 +21,10 @@
 
 		<div class="panel-heading root-panel-heading">
             <!-- Name -->
-               <b class="i18n-elementtype-DiagramModelNote"></b>
+               <b class="i18n-elementtype-AccessRelationship"></b>
             <!-- If a View with Viewpoint -->
-			   (<span class="i18n-elementtype-DiagramModelNote"></span>)
-			   <a class="glyphicon glyphicon-info-sign" id="hint-DiagramModelNote" target="hint"></a>
+			   (<span class="i18n-elementtype-AccessRelationship"></span>)
+			   <a class="glyphicon glyphicon-info-sign" id="hint-AccessRelationship" target="hint"></a>
 		</div>
 
 		<div class="panel-body root-panel-body">
@@ -34,19 +34,32 @@
 				<!-- Nav tabs -->
 				<ul class="nav nav-tabs" role="tablist">
                     <!-- Purpose / Documentation / Content -->
-                       <li role="presentation" class="active"><a href="#documentation" aria-controls="documentation" role="tab" data-toggle="tab" class="i18n-content"></a></li>
+					   <li role="presentation" class="active"><a href="#documentation" aria-controls="documentation" role="tab" data-toggle="tab" class="i18n-documentation"></a></li>
 
                     <!-- Properties -->
                     <li role="presentation"><a href="#properties" aria-controls="properties" role="tab" data-toggle="tab" class="i18n-properties"></a></li>
 
                     <!-- Analysis -->
+                    	<li role="presentation"><a href="#analysis" aria-controls="analysis" role="tab" data-toggle="tab" class="i18n-analysis"></a></li>
 
 				</ul>
 
 				<!-- Tab panes -->
 				<div class="tab-content">
 					<div role="tabpanel" class="tab-pane active" id="documentation">
-						<div class="convertlinks documentation" style="white-space:pre-wrap">Onderzoeksbedrijfsrollandschap</div>
+							<br>
+							<b class="i18n-relation-source"></b>
+								<a href="../elements/id-c2e02c9763574bb1981cd6b5368ac51b.html" target="element">
+									Inrichten en sturen onderzoeksactiviteit
+								</a>
+							<br>
+							<b class="i18n-relation-target"></b>
+								<a href="../elements/id-dec6ff7d6f2849038673c6a2297ffe26.html" target="element">
+									Onderzoeksbesluit
+								</a>
+							<br>
+							<br>
+						<div class="convertlinks documentation" style="white-space:pre-wrap"></div>
 					</div>
 					<div role="tabpanel" class="tab-pane" id="properties">
 						<table class="table table-striped table-hover table-condensed">
@@ -70,6 +83,10 @@
 								</tr>
 							</thead>
 							<tbody>
+								<tr id="used-in-views-id-def640f981c648e38f7038bd0fb03d2b">
+																	<td><a href="../views/id-def640f981c648e38f7038bd0fb03d2b.html" target="view" title="5. Kennisveiligheid: applicatieservices-view"> 5. Kennisveiligheid: applicatieservices-view </a></td>
+																	<td><span class="i18n-viewpoint-" /></td>
+																</tr>
 							</tbody>
 						</table>
 						<table class="table table-striped table-hover table-condensed" id="model-relations">
